@@ -1,7 +1,7 @@
-## Alec
-## Benny
-## George
-## Jess
-## Junhua
-## Luke
-## Michael
+## Benny Chan
+## George Chu
+## Jess Schmidt
+## Junhua Yang
+## Michael Ahn
+## Luke Wassink
+## Alec Korotney
