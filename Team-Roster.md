@@ -1,4 +1,4 @@
-## Benny Chan
+## Ching Hang Benny Chan
 ## George Chu
 ## Jess Schmidt
 ## Junhua Yang
