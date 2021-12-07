@@ -1,4 +1,5 @@
 ## Ching Hang Benny Chan
+I have worked on the majority of the framework of the app's UI. In addition, I designed how the data is stored and passed between activities. I coded the popups and the dynamic display of the list of vehicles, participants, witnesses, and reports using a combination of RecyclerView and CardView. The information forms, previews, and how the text inputs were handled were also created by me. Most buttons related to user inputs were designed by me, such as the circular save button. I have used SharedPreferences to save/load the user reports locally. I have cooperated with Luke to ensure that the frontend does not conflict with the backend. 
 ## George Chu
 ## Jess Schmidt
 ## Junhua Yang
